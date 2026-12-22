@@ -1,40 +1,130 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Phishing URL Detection</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Phishing URL Detection</title>
+
+    <link rel="stylesheet" href="./static/style.css">
 </head>
+
 <body>
-  <main class="container">
-    <section class="hero">
-      <span class="tag">CYBER SECURITY PROJECT</span>
-      <h1>Phishing URL Detection</h1>
-      <p>Check a website link for common warning signs before you open it.</p>
-    </section>
 
-    <section class="checker">
-      <label for="urlInput">Enter website URL</label>
-      <div class="input-row">
-        <input id="urlInput" type="text" placeholder="https://example.com" autocomplete="url">
-        <button id="checkButton" type="button">Check URL</button>
-      </div>
-      <p class="hint">Tip: Paste the complete link, including the domain.</p>
-      <div id="result" class="result hidden" aria-live="polite"></div>
-    </section>
+    <main class="container">
 
-    <section class="info">
-      <h2>What does this tool check?</h2>
-      <ul>
-        <li>HTTPS usage</li>
-        <li>Unusually long URLs</li>
-        <li>IP addresses used as website hosts</li>
-        <li>Suspicious words and domain patterns</li>
-      </ul>
-    </section>
-    <footer>Educational demonstration · Always verify links independently.</footer>
-  </main>
-  <script src="{{ url_for('static', filename='script.js') }}"></script>
+        <header class="hero">
+
+            <span class="tag">CYBER SECURITY PROJECT</span>
+
+            <h1>Phishing URL Detection</h1>
+
+            <p>
+                Protect yourself from online threats.
+                Check website URLs for suspicious activities
+                before opening them.
+            </p>
+
+        </header>
+
+        <section class="checker">
+
+            <div class="section-heading">
+                <span class="icon">🔐</span>
+                <h2>Website Security Checker</h2>
+            </div>
+
+            <p class="description">
+                Enter a website URL below to check for
+                common phishing warning signs.
+            </p>
+
+            <label for="urlInput">Enter Website URL</label>
+
+            <div class="input-row">
+
+                <input
+                    type="text"
+                    id="urlInput"
+                    placeholder="https://example.com"
+                    autocomplete="url"
+                >
+
+                <button id="checkButton" type="button">
+                    Scan URL
+                </button>
+
+            </div>
+
+            <p class="hint">
+                Paste the complete website link to scan it.
+            </p>
+
+            <div id="result" class="result hidden"
+                 aria-live="polite"></div>
+
+        </section>
+
+        <section class="info">
+
+            <h2>What Does This Tool Check?</h2>
+
+            <div class="features">
+
+                <div class="feature">
+                    <span>🔒</span>
+                    <div>
+                        <h3>HTTPS Security</h3>
+                        <p>Checks whether the website uses HTTPS.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <span>🔍</span>
+                    <div>
+                        <h3>Suspicious Words</h3>
+                        <p>Identifies common phishing-related words.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <span>🌐</span>
+                    <div>
+                        <h3>IP Address</h3>
+                        <p>Checks whether an IP address is used as a host.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <span>⚠️</span>
+                    <div>
+                        <h3>URL Structure</h3>
+                        <p>Checks unusually long URLs and suspicious patterns.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="notice">
+            <h3>🛡️ Security Awareness</h3>
+            <p>
+                Never share passwords or personal information
+                on suspicious websites. Always verify website
+                addresses before clicking links.
+            </p>
+        </section>
+
+        <footer>
+            <p>Phishing URL Detection | Cyber Security Project</p>
+            <p>Educational demonstration · 2026</p>
+        </footer>
+
+    </main>
+
+    <script src="./static/script.js"></script>
+
 </body>
 </html>
