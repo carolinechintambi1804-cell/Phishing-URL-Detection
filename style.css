@@ -1,8 +1,18 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #0b1220 !important;
-    color: white !important;
-    font-family: Arial, sans-serif !important;
+    background: #0b1220;
+    color: #e8eef9;
+    font-family: 'Inter', Arial, sans-serif;
+    min-height: 100vh;
+    padding: 35px 20px;
 }
 
 .container {
@@ -12,25 +22,238 @@ body {
 
 .hero {
     text-align: center;
-    padding: 40px 20px;
+    margin: 35px 0 40px;
 }
 
-h1 {
-    color: #2dd4bf !important;
+.tag {
+    display: inline-block;
+    background: #123b3b;
+    color: #2dd4bf;
+    border: 1px solid #0f766e;
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
 }
 
-.checker, .info {
+.hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 22px 0 15px;
+}
+
+.hero p {
+    color: #94a3b8;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.checker {
     background: #111c2e;
+    border: 1px solid #26364d;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.25);
+}
+
+.checker h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #94a3b8;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.input-row {
+    display: flex;
+    gap: 12px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 16px;
+    background: #0b1220;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #14b8a6;
+}
+
+input::placeholder {
+    color: #64748b;
+}
+
+button {
+    padding: 15px 25px;
+    background: #0f766e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #14b8a6;
+    transform: translateY(-2px);
+}
+
+.hint {
+    margin-top: 13px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.result {
+    margin-top: 25px;
+    padding: 22px;
+    border-radius: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.result h3 {
+    margin-bottom: 10px;
+}
+
+.result ul {
+    padding-left: 22px;
+    margin: 12px 0;
+}
+
+.result.safe {
+    background: #102d29;
+    border: 1px solid #16a34a;
+    color: #86efac;
+}
+
+.result.warning {
+    background: #332817;
+    border: 1px solid #d97706;
+    color: #fcd34d;
+}
+
+.result.danger {
+    background: #351b25;
+    border: 1px solid #dc2626;
+    color: #fca5a5;
+}
+
+.hidden {
+    display: none;
+}
+
+.info {
+    margin-top: 25px;
     padding: 30px;
-    margin: 20px 0;
+    background: #111c2e;
     border: 1px solid #26364d;
     border-radius: 18px;
 }
 
-button {
-    background: #0f766e;
+.info h2 {
     color: white;
-    padding: 14px 25px;
-    border: none;
-    border-radius: 10px;
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.feature {
+    background: #0b1220;
+    border: 1px solid #26364d;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.feature span {
+    font-size: 25px;
+}
+
+.feature h3 {
+    color: #2dd4bf;
+    font-size: 15px;
+    margin: 12px 0 8px;
+}
+
+.feature p {
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.notice {
+    margin-top: 25px;
+    padding: 22px;
+    background: #102d29;
+    border: 1px solid #0f766e;
+    border-radius: 12px;
+}
+
+.notice h3 {
+    color: #2dd4bf;
+    margin-bottom: 10px;
+}
+
+.notice p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 35px;
+    padding: 20px;
+    color: #64748b;
+    font-size: 12px;
+    line-height: 2;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 14px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .checker {
+        padding: 22px;
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
 }
