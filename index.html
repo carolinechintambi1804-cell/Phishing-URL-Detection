@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phishing URL Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <span class="tag">CYBER SECURITY PROJECT</span>
+      <h1>Phishing URL Detection</h1>
+      <p>Check a website link for common warning signs before you open it.</p>
+    </section>
+
+    <section class="checker">
+      <label for="urlInput">Enter website URL</label>
+      <div class="input-row">
+        <input id="urlInput" type="text" placeholder="https://example.com" autocomplete="url">
+        <button id="checkButton" type="button">Check URL</button>
+      </div>
+      <p class="hint">Tip: Paste the complete link, including the domain.</p>
+      <div id="result" class="result hidden" aria-live="polite"></div>
+    </section>
+
+    <section class="info">
+      <h2>What does this tool check?</h2>
+      <ul>
+        <li>HTTPS usage</li>
+        <li>Unusually long URLs</li>
+        <li>IP addresses used as website hosts</li>
+        <li>Suspicious words and domain patterns</li>
+      </ul>
+    </section>
+    <footer>Educational demonstration · Always verify links independently.</footer>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
