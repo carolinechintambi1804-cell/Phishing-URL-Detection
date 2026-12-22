@@ -1,27 +1,93 @@
-# Phishing URL Detection System
+🔐 Phishing URL Detection
 
-## Overview
-A small Streamlit web application that checks a URL for common phishing warning signs using transparent, rule-based heuristics.
+📌 Project Overview
 
-## Features
-- URL input and risk score (0–100)
-- Low, Medium, and High risk labels
-- Explains which warning signs were found
-- Checks HTTPS, IP-based hosts, `@` symbols, URL length, Punycode, subdomains, suspicious words, and selected TLDs
-- Does not visit the entered website or transmit the URL
+Phishing URL Detection is a beginner-friendly cybersecurity project developed using Python, Flask, HTML, CSS, and JavaScript. It analyzes submitted URLs and identifies common warning signs that may indicate a phishing website.
 
-## Requirements
-- Python 3.9 or newer
-- Internet connection only to install Streamlit
+🎯 Objectives
 
-## Run the project
-1. Extract the ZIP file.
-2. Open a terminal in this folder.
-3. Install the dependency:
-   `pip install -r requirements.txt`
-4. Start the app:
-   `streamlit run app.py`
-5. Open the local address shown in the terminal (usually http://localhost:8501).
+- Identify suspicious URLs.
+- Detect common phishing indicators.
+- Improve awareness of online security threats.
+- Provide a simple and user-friendly interface.
 
-## Important limitation
-This is an educational prototype, not a production anti-phishing service. It can produce false positives and false negatives. HTTPS does not prove that a site is trustworthy. Never enter passwords or personal data into a suspicious website.
+✨ Features
+
+- Simple and responsive web interface.
+- URL analysis using Python Flask.
+- Detects missing HTTPS.
+- Identifies unusually long URLs.
+- Detects IP-based hosts.
+- Checks for suspicious keywords.
+- Displays URL analysis results.
+
+🛠️ Technologies Used
+
+- Python
+- Flask
+- HTML5
+- CSS3
+- JavaScript
+
+📂 Project Structure
+
+Phishing-URL-Detection/
+│
+├── app.py
+├── requirements.txt
+├── templates/
+│   └── index.html
+├── static/
+│   ├── style.css
+│   └── script.js
+└── README.md
+
+⚙️ Installation and Setup
+
+1. Clone the repository
+
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+2. Open the project folder
+
+cd Phishing-URL-Detection
+
+3. Install dependencies
+
+pip install -r requirements.txt
+
+4. Run the application
+
+python app.py
+
+5. Open in browser
+
+Visit:
+
+http://127.0.0.1:5000
+
+🔍 How It Works
+
+1. Enter a website URL in the input field.
+2. Click the Analyze button.
+3. The application checks the URL for common suspicious characteristics.
+4. The results are displayed on the screen.
+
+⚠️ Limitations
+
+This project uses basic rule-based checks and does not use a trained machine-learning model or a live threat-intelligence database. Therefore, it cannot guarantee whether a website is safe or malicious.
+
+🚀 Future Improvements
+
+- Integrate machine-learning algorithms.
+- Connect to real-time threat-intelligence databases.
+- Improve phishing detection accuracy.
+- Add URL reputation checking.
+
+👩‍💻 Author
+
+Caroline
+
+📄 License
+
+This project is created for educational purposes.
