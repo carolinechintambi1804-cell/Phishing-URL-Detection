@@ -9,64 +9,91 @@
 
 body {
     min-height: 100vh;
-    font-family: 'Inter', sans-serif;
     background: #0b1220;
     color: #e8eef9;
+    font-family: 'Inter', sans-serif;
     padding: 40px 20px;
 }
 
-/* Main Container */
 .container {
     max-width: 850px;
     margin: auto;
 }
 
-/* Header Section */
+/* Header */
+
 .hero {
     text-align: center;
-    margin: 45px 0;
+    margin: 35px 0 40px;
 }
 
 .tag {
     display: inline-block;
-    padding: 8px 16px;
+    padding: 9px 18px;
     background: rgba(20, 184, 166, 0.12);
-    color: #2dd4bf;
     border: 1px solid #0f766e;
     border-radius: 30px;
+    color: #2dd4bf;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 1.5px;
 }
 
-h1 {
+.hero h1 {
+    margin: 22px 0 15px;
     font-size: 42px;
     font-weight: 800;
-    margin: 22px 0 15px;
     color: #ffffff;
 }
 
 .hero p {
+    max-width: 600px;
+    margin: auto;
     color: #94a3b8;
-    font-size: 16px;
-    line-height: 1.7;
+    font-size: 15px;
+    line-height: 1.8;
 }
 
-/* URL Checker Card */
+/* Checker Card */
+
 .checker {
+    padding: 35px;
     background: #111c2e;
     border: 1px solid #26364d;
     border-radius: 18px;
-    padding: 35px;
-    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    color: #ffffff;
+}
+
+.icon {
+    font-size: 25px;
+}
+
+.description {
+    color: #94a3b8;
+    margin-bottom: 25px;
+    line-height: 1.6;
 }
 
 label {
     display: block;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
     font-weight: 600;
     color: #f1f5f9;
 }
+
+/* Input */
 
 .input-row {
     display: flex;
@@ -88,7 +115,7 @@ input {
 
 input:focus {
     border-color: #14b8a6;
-    box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.12);
+    box-shadow: 0 0 0 3px rgba(20,184,166,0.12);
 }
 
 input::placeholder {
@@ -96,6 +123,7 @@ input::placeholder {
 }
 
 /* Button */
+
 button {
     padding: 15px 25px;
     background: #0f766e;
@@ -124,12 +152,14 @@ button:disabled {
     font-size: 13px;
 }
 
-/* Result Section */
+/* Result */
+
 .result {
     margin-top: 25px;
     padding: 22px;
     border-radius: 12px;
     line-height: 1.7;
+    overflow-wrap: anywhere;
 }
 
 .result h3 {
@@ -165,6 +195,7 @@ button:disabled {
 }
 
 /* Information Section */
+
 .info {
     margin-top: 25px;
     padding: 30px;
@@ -174,37 +205,82 @@ button:disabled {
 }
 
 .info h2 {
+    margin-bottom: 25px;
+    font-size: 22px;
     color: #ffffff;
-    font-size: 21px;
-    margin-bottom: 20px;
 }
 
-.info ul {
-    list-style: none;
+.features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
 }
 
-.info li {
-    padding: 12px 0;
-    color: #cbd5e1;
-    border-bottom: 1px solid #26364d;
+.feature {
+    display: flex;
+    gap: 14px;
+    padding: 18px;
+    background: #0b1220;
+    border: 1px solid #26364d;
+    border-radius: 12px;
+    transition: 0.3s;
 }
 
-.info li::before {
-    content: "✓";
+.feature:hover {
+    border-color: #14b8a6;
+    transform: translateY(-3px);
+}
+
+.feature span {
+    font-size: 24px;
+}
+
+.feature h3 {
+    margin-bottom: 8px;
     color: #2dd4bf;
-    font-weight: bold;
-    margin-right: 12px;
+    font-size: 15px;
+}
+
+.feature p {
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Security Notice */
+
+.notice {
+    margin-top: 25px;
+    padding: 22px;
+    background: rgba(15,118,110,0.12);
+    border: 1px solid #0f766e;
+    border-radius: 12px;
+}
+
+.notice h3 {
+    color: #2dd4bf;
+    margin-bottom: 10px;
+}
+
+.notice p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.7;
 }
 
 /* Footer */
+
 footer {
+    margin-top: 35px;
+    padding: 20px;
     text-align: center;
-    padding: 30px 10px;
     color: #64748b;
-    font-size: 13px;
+    font-size: 12px;
+    line-height: 2;
 }
 
-/* Responsive Design */
+/* Mobile Responsive */
+
 @media (max-width: 600px) {
 
     body {
@@ -212,10 +288,10 @@ footer {
     }
 
     .hero {
-        margin: 35px 0;
+        margin: 30px 0;
     }
 
-    h1 {
+    .hero h1 {
         font-size: 30px;
     }
 
@@ -227,12 +303,20 @@ footer {
         padding: 22px;
     }
 
+    .section-heading h2 {
+        font-size: 18px;
+    }
+
     .input-row {
         flex-direction: column;
     }
 
     button {
         width: 100%;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
     }
 
     .info {
